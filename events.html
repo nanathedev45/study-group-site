@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Meetups | Study Circle</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+    <a class="logo" href="index.html">Study Circle</a>
+    <button class="menu-button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="events.html" aria-current="page">Meetups</a>
+    </nav>
+</header>
+<main class="page-content">
+    <p class="eyebrow">Come as you are</p>
+    <h1>Our weekly meetup</h1>
+    <article class="card meetup-card">
+        <h2>Wednesday study hour</h2>
+        <p><strong>When:</strong> Wednesdays, 4:00–5:30 pm</p>
+        <p><strong>Where:</strong> Unity Hall, room 12</p>
+        <p>Bring whatever you are working on. We will start with a quiet study hour and finish with time to ask questions.</p>
+    </article>
+    <section class="signup">
+        <h2>Let us know you are coming</h2>
+        <p>Leave your name and we will save you a seat.</p>
+        <form id="signup-form" novalidate>
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+            <button class="button" type="submit">Save my seat</button>
+            <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+        </form>
+    </section>
+</main>
+<footer><p>Study Circle · Unity Hall Student Group</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
