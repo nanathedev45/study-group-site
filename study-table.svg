@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-labelledby="title desc">
+    <title id="title">A study table</title><desc id="desc">A notebook, books and tea on a green table.</desc>
+    <rect width="600" height="420" rx="20" fill="#dce9d8"/><rect x="42" y="285" width="516" height="82" rx="12" fill="#927254"/>
+    <path d="M130 245h160v35H130z" fill="#e8c878"/><path d="M144 203h160v36H144z" fill="#cf7861"/><path d="M165 165h145v32H165z" fill="#b77991"/>
+    <rect x="330" y="175" width="135" height="105" rx="8" fill="#fffdf5" stroke="#8b3f5e" stroke-width="5"/><path d="M397 177v100M347 202h37m-37 18h37m27-18h38m-38 18h38" stroke="#dfb8c7" stroke-width="4"/>
+    <path d="M480 222h38v58h-38z" fill="#f4eee2" stroke="#8b3f5e" stroke-width="5"/><path d="M518 235q25 0 15 24h-15" fill="none" stroke="#8b3f5e" stroke-width="5"/><path d="M487 214q8-14 0-23m14 23q8-14 0-23" stroke="#b47a54" stroke-width="4"/>
+</svg>
